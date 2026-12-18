@@ -1,30 +1,12 @@
-<div align=center>
-    <img src="https://github.com/kimichenn/kimichenn/assets/66824523/ba48963a-6ece-4d7e-adca-011617953421" alt="Hey! I'm Kimi" />
-</div>
+# Kimi Chen
 
-<h3 align=center>I build ML-powered systems from computer vision to data pipelines with a focus on shipping useful things.</h3>
+I'm studying Data Science and Applied Mathematics at UC San Diego.
+I'm interested in backend engineering, APIs, and building useful software.
 
+### Selected projects
 
-<br>
-<h2 align="center">Languages and Tools</h2>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,cpp,java,sqlite,linux,git,docker,js,ts,react,html,css,bootstrap,tailwind,django,flask,ps,pr,ai,figma,vim,vscode,obsidian&perline=9" />
-</div>
-<br>
+- [File Order Randomizer](https://github.com/kimichenn/file-order-randomizer). An Adobe Premiere Pro extension with over 8,000 downloads.
+- [Course Flow](https://github.com/kimichenn/course-flow). An interactive prerequisite graph and academic planning tool for UC San Diego students.
+- [Long-Context LLM Research](https://github.com/kimichenn/dsc180a-project). Research on how language models reason over conflicting records.
 
-<h2 align="center">For the curious, here is my VSCode setup</h2>
-<dl><dd><dl><dd><dl><dd><dl><dd>
-<ul>
-    <li><strong>Theme:</strong> <a href="https://marketplace.visualstudio.com/items?itemName=marlosirapuan.nord-deep">Nord Deep</a> (v1.0.623; the older version with a lighter background)</li>
-    <li><strong>Font</strong>: Source Code Pro</li>
-</ul>
-</dd></dl></dd></dl></dd></dl></dd></dl>
-
-<h2 align=center>What I'm up to</h2>
-<dl><dd><dl><dd><dl><dd><dl><dd>
-    <ul>
-        <li>🧩 Check out my <a href="https://exchange.adobe.com/apps/cc/108912/file-order-randomizer">Premiere Pro extension</a> that shuffles the order of selected files to a new timeline</li>
-        <li>👯 ... or my <a href="https://github.com/kimichenn/nord-deep-mpl-stylesheet">Nord Deep matplotlib themes</a></li>
-		<li>🌐 ... or my <a href="https://www.kimichen.net/">website</a>!</li>
-    </ul>
-</dd></dl></dd></dl></dd></dl></dd></dl>
+[Personal website](https://www.kimichen.net/)
